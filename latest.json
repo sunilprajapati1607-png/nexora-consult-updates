@@ -1,14 +1,14 @@
 {
   "product": "Nexora Consult",
   "desktop": {
-    "version": "2.0.3",
-    "url": "https://github.com/sunilprajapati1607-png/nexora-consult-updates/releases/download/v2.0.3/Nexora-Consult-Setup-2.0.3.exe",
-    "sha256": "8f4547425e5bf5bed02280f9457bcab766a5ada230a0ce7cb660a946773f0a55",
-    "sizeBytes": 121096285,
-    "notes": "The Calendar: a day's colour sits a little inside its box so the day's border shows, and the date is above the colour - dark and bold.",
-    "publishedAt": "2026-11-16T14:00:43.059Z",
-    "sig": "MEQCIA/QWl9QpxZfXEDwWRi0wUEyqFyYlkbtuSS3aoidhQnxAiBePa6wunv2P14wvDt44sDrpJMyjCnVOr0FbAX3AquwHA==",
-    "sig2": "MEYCIQCGeVsVvbRs2dlHCWPE2o/aLjDO/4OvpC1ZTVB/qy078QIhAPrt+7XZj54a8ltqFzeFxGPt4kGJ3L6aEe5drfz2A9cT"
+    "version": "2.0.4",
+    "url": "https://github.com/sunilprajapati1607-png/nexora-consult-updates/releases/download/v2.0.4/Nexora-Consult-Setup-2.0.4.exe",
+    "sha256": "62f996eed38dbd9d821e2188d0db194303aa74d51d0b9f3b79301d7e1bc86169",
+    "sizeBytes": 121097557,
+    "notes": "A renamed computer gets in again: the computer keeps the identity it joined its company with (a changed name, network card or Windows tool no longer locks it out).",
+    "publishedAt": "2026-12-08T10:11:21.401Z",
+    "sig": "MEUCIF1THd3eg/bPVIech0PGBw9oVJqhw7EEgJIYE/vv6U0fAiEA+vlU6IYITinI5C4txePhvyPrwt/ICh7fJIVLNn/KyXE=",
+    "sig2": "MEQCIHUgIpkwB8iYykMjsX61tOdGw+jksVa4crFKaIQW/P7qAiAn8GbDNgdCH+IZARWUFZoXtC9/FApQfxKn/IWQ82p5+g=="
   },
-  "updatedAt": "2026-11-16T14:00:43.059Z"
+  "updatedAt": "2026-12-08T10:11:21.401Z"
 }
